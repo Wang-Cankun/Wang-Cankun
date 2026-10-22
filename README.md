@@ -1,15 +1,22 @@
-# Hi, I'm Cankun 👋 
+# Hi, I'm Cankun 👋
 
-https://cankun.me/ 
+📍 Dallas, TX · 🌐 [cankun.me](https://cankun.me/)
 
-📍 **Dallas, TX** | 🧬 **Biomedical AI Infrastructure**
+I build software that helps biomedical researchers work with large datasets and AI: single-cell and spatial omics analysis, agent-driven research tools, and the secure cloud platforms underneath them.
 
-> Data Scientist II at UT Southwestern Medical Center (BDSC, School of Public Health). My work spans biomedical research software, AI infrastructure, cloud computing, and multi-omics analysis.
+I'm a Data Scientist II at **UT Southwestern Medical Center** (School of Public Health). Before that, I spent seven years at **The Ohio State University**, most recently leading the AI infrastructure team at the Pelotonia Institute for Immuno-Oncology.
 
 [![CV](https://img.shields.io/badge/-CV-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/Wang-Cankun/Wang-Cankun/blob/main/Cankun_Wang_CV.pdf)
 [![Google Scholar](https://img.shields.io/badge/-Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MCccvxgAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cankun-wang/)
 [![X](https://img.shields.io/badge/-@WangCankun-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/WangCankun)
+
+## What I Do
+
+- **AI agents for research** — Conversational agents over biomedical knowledge bases, reusable agent skill libraries, and a multi-provider LLM gateway with usage tracking. Contributor to BioChatter (*Nature Biotechnology* 2025).
+- **Single-cell and spatial multi-omics** — Bulk, single-cell, and spatial analysis for immuno-oncology, cardiac development, lung disease, and neurodegeneration studies, published in *Circulation*, *European Heart Journal*, and *Immunity*.
+- **Research software and databases** — Web databases, servers, and packages used by outside groups, including ssREAD, scREAD, IRIS3, and DESSO-DB.
+- **Secure research computing** — HIPAA-compliant AWS and Azure environments for clinical and multi-omics studies, including a multi-institution clinical trial dataset.
 
 ## Selected Publications
 
@@ -36,22 +43,14 @@ https://cankun.me/
 
 <sub><sup>★</sup> first or co-first author</sub>
 
-## What I Do
-
-- **AI Agent Systems** - RAG pipelines, knowledge graphs, LLM integration for biomedical research workflows
-- **Cloud Infrastructure** - Designing and managing HIPAA-compliant research computing platforms (AWS, Azure)
-- **Multi-omics Analysis** - Single-cell, spatial transcriptomics, and multi-omics data for cancer immunotherapy and neurodegenerative diseases
-- **Full-stack Development** - Research web applications, databases, and knowledgebases (Vue.js, NestJS, TypeScript, MySQL)
-
----
-
 <details>
 <summary>Background</summary>
 
+- 2026–now: Data Scientist II, UT Southwestern Medical Center
+- 2024–2026: Biostatistics Senior Analyst, Pelotonia Institute for Immuno-Oncology, Ohio State
+- 2019–2024: Biomedical Informatics Specialist, Department of Biomedical Informatics, Ohio State
 - MS Plant Science, South Dakota State University
 - BS Software Engineering, Beijing Jiaotong University
-- Data Scientist II, UT Southwestern Medical Center, since September 2026
-- Previously built bioinformatics tools and cloud infrastructure at Ohio State (2019-2026), including the Pelotonia Institute for Immuno-Oncology
 
 </details>
 
