@@ -47,7 +47,7 @@
       "institution": "Pelotonia Institute for Immuno-Oncology · OSU Comprehensive Cancer Center",
       "bullets": [
         "Led the **AI infrastructure team** at the Center for AI & Bioinformatics in Immuno-Oncology (CATION) at PIIO. Built agent-driven research infrastructure for PIIO investigators: conversational research agents over biomedical knowledge bases, reusable agent skill libraries, and a multi-provider LLM gateway with usage tracking and cost optimization.",
-        "Led computational analysis of bulk, single-cell, and spatial multi-omics datasets across immuno-oncology, cardiac development, lung disease, and neurodegeneration programs; contributing or co-first author on cross-institution studies in //Nature Biotechnology//, //Circulation//, //Circulation Research//, //European Heart Journal//, and //Immunity//.",
+        "Led computational analysis of bulk, single-cell, and spatial multi-omics datasets across immuno-oncology, cardiac development, lung disease, and neurodegeneration programs; contributing or co-first author on cross-institution studies in //Nature Methods//, //Nature Biotechnology//, //Circulation//, //Circulation Research//, //European Heart Journal//, and //Immunity//.",
         "Engineered **full-stack research web applications** and interactive biomedical databases with real-time data streaming, spatial visualization, and automated testing; production deployments include ssREAD (//Nature Communications// 2024).",
         "Managed **HIPAA/PHI-compliant** clinical and multi-omics data for multi-institutional studies, including the LCMC3 neoadjuvant atezolizumab trial (Genentech); used OSU LifeScale (Databricks) to access EHR-linked clinical data for CATION research.",
         "Onboarded bench scientists, clinicians, and computational teams to agent-driven research workflows through hands-on training, custom skill development, and integration support."
@@ -108,6 +108,7 @@
       {
         "label": "First and Co-First Author",
         "entries": [
+          { "citation": "Jia Le Lee*, Johanna Schaffenrath*, {self*}, Lollija Gladiseva, Jia-Ying Joey Lee, Wenrui Wu, Yuzhou Chang, et al. \"Large-Scale Quantitative Assessment of Tissue Preparation and Staining Conditions for Robust Multiplexed Imaging of FFPE Tissue Samples.\" //Nature Methods// (2026). doi:10.1038/s41592-026-03317-1" },
           { "citation": "{self}, Diana Acosta, Megan McNutt, Jiang Bian, Anjun Ma, Hongjun Fu, and Qin Ma. \"A Single-Cell and Spatial RNA-Seq Database for Alzheimer's Disease (ssREAD).\" //Nature Communications// 15, no. 1 (2024): 4710." },
           { "citation": "{self}, Anjun Ma, Yingjie Li, Megan E. McNutt, Shiqi Zhang, Jiangjiang Zhu, Rebecca Hoyd, et al. \"A Bioinformatics Tool for Identifying Intratumoral Microbes from the ORIEN Dataset.\" //Cancer Research Communications// 4, no. 2 (2024): 293–302." },
           { "citation": "Shiqiao Ye*, {self*}, Zhaohui Xu*, Hui Lin, Xiaoping Wan, Yang Yu, Subhodip Adhicary, Joe Z. Zhang, Yang Zhou, Chun Liu, Matthew Alonzo, Jianli Bi, Angelina Ramirez-Navarro, Isabelle Deschenes, Qin Ma, Vidu Garg, Joseph C. Wu, and Ming-Tao Zhao. \"Impaired Human Cardiac Cell Development due to NOTCH1 Deficiency.\" //Circulation Research// (2023). doi:10.1161/CIRCRESAHA.122.321398" },

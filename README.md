@@ -24,6 +24,10 @@ I'm a Data Scientist II at **UT Southwestern Medical Center** (School of Public 
 
 - A platform for the biomedical application of large language models — *Nature Biotechnology* 2025 [doi](https://doi.org/10.1038/s41587-024-02534-3)
 
+<h4>Spatial Omics Methods</h4>
+
+- Large-scale quantitative assessment of tissue preparation and staining for multiplexed imaging of FFPE tissue — *Nature Methods* 2026 [doi](https://doi.org/10.1038/s41592-026-03317-1) <sup>★</sup>
+
 <h4>Disease-driven Computational Analysis</h4>
 
 - Common and divergent cellular aetiologies underlying HLHS and HRHS — *European Heart Journal* 2025 [doi](https://doi.org/10.1093/eurheartj/ehaf121)
