@@ -4,8 +4,6 @@
 <meta charset="UTF-8">
 <title>Cankun Wang · CV</title>
 <style>
-  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader.ttf") format("truetype"); font-weight: 200 800; font-style: normal; }
-  @font-face { font-family: "Inter"; src: url("fonts/Inter.ttf") format("truetype"); font-weight: 100 900; font-style: normal; }
 
   @page {
     size: A4;
@@ -27,9 +25,10 @@
     --brand:     #1B365D;
     --brand-tint: #EEF2F7;
 
-    --serif: "Newsreader", "Source Serif 4", "Charter", Georgia, "Times New Roman", serif;
-    --sans:  "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-    --mono:  "JetBrains Mono", "SF Mono", Consolas, Monaco, monospace;
+    /* One family throughout; Helvetica Neue has the 500 weight that plain Helvetica lacks. */
+    --serif: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --sans:  "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono:  "Helvetica Neue", Helvetica, Arial, sans-serif;
   }
 
   html, body { background: var(--parchment); }
