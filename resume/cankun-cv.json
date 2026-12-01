@@ -37,8 +37,11 @@
       "position": "Data Scientist II",
       "institution": "BDSC, School of Public Health · UT Southwestern Medical Center",
       "bullets": [
-        "Develop algorithms, research software, and computational infrastructure for biomedical research.",
-        "Collaborate with researchers and bioinformatics teams to define computational problems and develop, test, and maintain analysis tools."
+        "Lead computational analysis for **multi-center spatial multi-omics studies**, integrating Xenium spatial transcriptomics, imaging mass cytometry (IMC), and histopathology: cross-site data integration, cell-level cross-modality registration and matching, segmentation, batch correction and normalization, and cell-type annotation.",
+        "Develop **interactive multimodal tissue browsers** that overlay spatial RNA, protein, and histology on shared coordinates with cell segmentations, hosted on BioHPC for collaborating teams across institutions.",
+        "Build and maintain a **shared Xenium analysis workflow** as reusable AI agent skills covering data intake, QC, preprocessing, downstream analysis, figures, and automated reporting, with scripted checks, behavior tests, and Snakemake pipelines; train core members on agent-driven analysis.",
+        "Lead **LLM-based clinical information extraction** from pathology reports and clinical notes on HIPAA-compliant Azure OpenAI, with reproducible evaluation against expert annotations and downstream survival analyses.",
+        "Partner with clinical and translational investigators in oncology, immunology, and pediatric disease to design analyses of spatial, single-cell, and proteomic data, and present results to multi-site research teams."
       ]
     },
     {
