@@ -32,15 +32,15 @@ I'm a Data Scientist II at **UT Southwestern Medical Center** (School of Public 
 
 - Common and divergent cellular aetiologies underlying HLHS and HRHS — *European Heart Journal* 2025 [doi](https://doi.org/10.1093/eurheartj/ehaf121)
 - Cell-free RNA signatures in maternal blood with fetal congenital heart disease — *Circulation Research* 2024 [doi](https://doi.org/10.1161/CIRCRESAHA.124.325024)
-- Identifying intratumoral microbes from the ORIEN dataset — *Cancer Research Communications* 2024 [doi](https://doi.org/10.1158/2767-9764.CRC-23-0268) <sup>★</sup>
-- Abnormal progenitor cell differentiation in hypoplastic right heart syndrome — *Circulation* 2024 [doi](https://doi.org/10.1161/CIRCULATIONAHA.123.067366)
+- Identifying intratumoral microbes from the ORIEN dataset — *Cancer Research Communications* 2024 [doi](https://doi.org/10.1158/2767-9764.CRC-23-0213) <sup>★</sup>
+- Abnormal progenitor cell differentiation in hypoplastic right heart syndrome — *Circulation* 2024 [doi](https://doi.org/10.1161/CIRCULATIONAHA.123.064213)
 - Impaired human cardiac cell development due to NOTCH1 deficiency — *Circulation Research* 2023 [doi](https://doi.org/10.1161/CIRCRESAHA.122.321398) <sup>★</sup>
 - Microglia coordinate cellular interactions during spinal cord repair — *Nature Communications* 2022 [doi](https://doi.org/10.1038/s41467-022-31797-0)
 - NIH SenNet Consortium to map senescent cells throughout the human lifespan — *Nature Aging* 2022 [doi](https://doi.org/10.1038/s43587-022-00326-5)
 
 <h4>Research Software & Databases</h4>
 
-- ssREAD: A single-cell and spatial RNA-seq database for Alzheimer's disease — *Nature Communications* 2024 [doi](https://doi.org/10.1038/s41467-024-49808-z) <sup>★</sup>
+- ssREAD: A single-cell and spatial RNA-seq database for Alzheimer's disease — *Nature Communications* 2024 [doi](https://doi.org/10.1038/s41467-024-49133-z) <sup>★</sup>
 - scGNN: A novel graph neural network framework for single-cell RNA-Seq — *Nature Communications* 2021 [doi](https://doi.org/10.1038/s41467-021-22197-x)
 - IRIS3: Integrated cell-type-specific regulon inference server from scRNA-Seq — *Nucleic Acids Research* 2020 [doi](https://doi.org/10.1093/nar/gkaa394) <sup>★</sup>
 - scREAD: A single-cell RNA-Seq database for Alzheimer's disease — *iScience* 2020 [doi](https://doi.org/10.1016/j.isci.2020.101769) <sup>★</sup>
